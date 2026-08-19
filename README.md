@@ -64,17 +64,6 @@ Me chamo **Kauã Eduardo Nunes Palota**, moro em Curitiba - PR e curso **Tecnolo
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=kauapalota&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kauapalota&theme=tokyonight&layout=compact&custom_title=Linguagens&langs_count=6&hide_border=true"/>
-
-</div>
-
----
-
 <div align="center">
 
 💬 *Sinta-se à vontade para conectar-se comigo ou explorar meus projetos!*
